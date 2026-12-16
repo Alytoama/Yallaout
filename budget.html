@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YallaOut | Budget Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/budget.js" defer></script>
+</head>
+<body>
+<header><h1>YallaOut.</h1><nav>
+<a href="index.html">Home</a><a href="explore.html">Explore</a><a href="budget.html">Budget</a>
+<a href="split.html">Split Bill</a><a href="availability.html">Availability</a>
+<a href="voting.html">Voting</a><a href="weather.html">Weather</a>
+</nav></header>
+<main class="narrow">
+<p class="small-title">PLAN AHEAD</p><h2>Budget Planner</h2><p>Plan your outing without going over budget.</p>
+<div class="box">
+<label>Total budget (EGP)</label><input type="number" id="budget">
+<label>Food cost (EGP)</label><input type="number" id="food">
+<label>Transport cost (EGP)</label><input type="number" id="transport">
+<label>Activities cost (EGP)</label><input type="number" id="activities">
+<button onclick="calculateBudget()">Calculate Budget</button>
+<p id="budgetResult"></p>
+</div>
+</main><footer>YallaOut. · BINF 301</footer></body></html>

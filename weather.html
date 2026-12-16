@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>YallaOut | Weather</title><link rel="stylesheet" href="css/style.css">
+<script src="js/weather.js" defer></script></head>
+<body>
+<header><h1>YallaOut.</h1><nav>
+<a href="index.html">Home</a><a href="explore.html">Explore</a><a href="budget.html">Budget</a>
+<a href="split.html">Split Bill</a><a href="availability.html">Availability</a>
+<a href="voting.html">Voting</a><a href="weather.html">Weather</a>
+</nav></header>
+<main class="narrow"><p class="small-title">MAKE THE MOST OF TODAY</p><h2>Weather & Recommendations</h2><p>Check live weather before choosing your outing.</p>
+<div class="box"><label>Choose a city</label><select id="city"><option value="">Choose city</option>
+<option value="Cairo">Cairo</option><option value="Alexandria">Alexandria</option><option value="Giza">Giza</option></select>
+<button onclick="getWeather()">Check Weather</button><p id="weatherResult"></p><p id="recommendation"></p></div>
+</main><footer>YallaOut. · BINF 301</footer></body></html>

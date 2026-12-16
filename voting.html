@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>YallaOut | Group Voting</title><link rel="stylesheet" href="css/style.css">
+<script src="js/voting.js" defer></script></head>
+<body>
+<header><h1>YallaOut.</h1><nav>
+<a href="index.html">Home</a><a href="explore.html">Explore</a><a href="budget.html">Budget</a>
+<a href="split.html">Split Bill</a><a href="availability.html">Availability</a>
+<a href="voting.html">Voting</a><a href="weather.html">Weather</a>
+</nav></header>
+<main class="narrow"><p class="small-title">CHOOSE TOGETHER</p><h2>Group Voting</h2><p>Suggest an outing and let everyone cast one vote.</p>
+<div class="box">
+<h3>Add an option</h3><label>Activity suggestion</label><input type="text" id="suggestion">
+<button onclick="addSuggestion()">Add Suggestion</button><p id="suggestionMessage"></p>
+<hr><h3>Cast your vote</h3><label>Your name</label><input type="text" id="voterName">
+<label>Select an option</label><select id="voteChoice"><option value="">Choose an activity</option></select>
+<button onclick="castVote()">Cast Vote</button><p id="voteMessage"></p>
+<hr><h3>Poll Results</h3><div id="voteResults">No suggestions yet.</div>
+</div></main><footer>YallaOut. · BINF 301</footer></body></html>

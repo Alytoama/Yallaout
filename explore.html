@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>YallaOut | Explore</title><link rel="stylesheet" href="css/style.css">
+<script src="js/explore.js" defer></script></head>
+<body>
+<header><h1>YallaOut.</h1><nav>
+<a href="index.html">Home</a><a href="explore.html">Explore</a><a href="budget.html">Budget</a>
+<a href="split.html">Split Bill</a><a href="availability.html">Availability</a>
+<a href="voting.html">Voting</a><a href="weather.html">Weather</a>
+</nav></header>
+<main><p class="small-title">FIND YOUR NEXT OUTING</p><h2>Outing Discovery</h2><p>Search and filter a sample list of Egyptian activities.</p>
+<div class="box filters">
+<div><label>Search by name</label><input type="text" id="searchName" placeholder="e.g. café"></div>
+<div><label>Area</label><select id="area"><option value="">All areas</option><option>Zamalek</option><option>Maadi</option><option>New Cairo</option><option>Downtown</option></select></div>
+<div><label>Category</label><select id="category"><option value="">All categories</option><option>Restaurants</option><option>Cafes</option><option>Outdoor</option><option>Entertainment</option></select></div>
+<div><label>Maximum price (EGP)</label><input type="number" id="maxPrice"></div>
+<button onclick="showActivities()">Apply Filters</button><button class="light-button" onclick="resetFilters()">Reset</button>
+</div><p id="activityCount"></p><div id="activityResult" class="cards"></div>
+</main><footer>YallaOut. · BINF 301</footer></body></html>

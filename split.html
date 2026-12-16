@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>YallaOut | Expense Splitter</title><link rel="stylesheet" href="css/style.css">
+<script src="js/split.js" defer></script></head>
+<body>
+<header><h1>YallaOut.</h1><nav>
+<a href="index.html">Home</a><a href="explore.html">Explore</a><a href="budget.html">Budget</a>
+<a href="split.html">Split Bill</a><a href="availability.html">Availability</a>
+<a href="voting.html">Voting</a><a href="weather.html">Weather</a>
+</nav></header>
+<main class="narrow"><p class="small-title">KEEP IT FAIR</p><h2>Expense Splitter</h2><p>Divide the bill equally between your friends.</p>
+<div class="box">
+<label>Total bill (EGP)</label><input type="number" id="bill">
+<label>Extra shared costs (EGP)</label><input type="number" id="extra" placeholder="Optional">
+<label>Number of people</label><input type="number" id="people">
+<button onclick="splitBill()">Split Bill</button><p id="splitResult"></p>
+</div></main><footer>YallaOut. · BINF 301</footer></body></html>

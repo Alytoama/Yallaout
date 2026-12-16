@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><title>YallaOut | Availability</title><link rel="stylesheet" href="css/style.css">
+<script src="js/availability.js" defer></script></head>
+<body>
+<header><h1>YallaOut.</h1><nav>
+<a href="index.html">Home</a><a href="explore.html">Explore</a><a href="budget.html">Budget</a>
+<a href="split.html">Split Bill</a><a href="availability.html">Availability</a>
+<a href="voting.html">Voting</a><a href="weather.html">Weather</a>
+</nav></header>
+<main class="narrow"><p class="small-title">GET THE GROUP TOGETHER</p><h2>Availability Planner</h2><p>Add your friends' available time slots.</p>
+<div class="box">
+<label>Friend's name</label><input type="text" id="friend">
+<label>Available time</label><select id="slot">
+<option value="">Choose a time</option><option>Today, 6 PM</option><option>Today, 7 PM</option>
+<option>Today, 8 PM</option><option>Tomorrow, 6 PM</option><option>Tomorrow, 7 PM</option>
+<option>Tomorrow, 8 PM</option></select>
+<button onclick="addAvailability()">Add Availability</button>
+<p id="availabilityMessage"></p><div id="availabilityList"></div><div id="bestTime"></div>
+</div></main><footer>YallaOut. · BINF 301</footer></body></html>
